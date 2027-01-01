@@ -2,16 +2,16 @@ apiVersion: v1
 entries:
   adguard:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4295538Z"
+    created: "2027-01-01T10:14:56.016938013Z"
     description: AdGuard Home - network-wide ad/tracker blocking DNS server
     digest: bfc0480a9212e7ab8fdc5f71c43191ae85964ab85df4a1b30752d991e72e2a83
     name: adguard
     urls:
-    - https://nbaerts.github.io/helm-repo/adguard-1.0.0.tgz
+    - adguard-1.0.0.tgz
     version: 1.0.0
   dashboard:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4323248Z"
+    created: "2027-01-01T10:14:56.017209568Z"
     description: Headlamp Kubernetes dashboard with RBAC and Gateway API HTTPRoute
       through WAF
     digest: b989435e9047968be6b3f1c1fbb3dc908fa33cfc1f5bb780b7cd08681847a366
@@ -23,11 +23,11 @@ entries:
     - https://headlamp.dev/
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/dashboard-1.0.0.tgz
+    - dashboard-1.0.0.tgz
     version: 1.0.0
   freellmapi:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4364984Z"
+    created: "2027-01-01T10:14:56.01747897Z"
     description: Self-hosted FreeLLMAPI router for OpenAI-compatible and Anthropic-compatible
       clients
     digest: b6a280d23d9ebdd639442952145411413d593e53faf0cc514d739bb6779ebc1b
@@ -38,11 +38,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/freellmapi-1.0.0.tgz
+    - freellmapi-1.0.0.tgz
     version: 1.0.0
   hello-world:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4387124Z"
+    created: "2027-01-01T10:14:56.017709084Z"
     description: A web application to test a new cluster
     digest: ba6264f3c5cc30dbce4ee6a555cfa66154590149fa599909979ad009566e97e3
     maintainers:
@@ -52,11 +52,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/hello-world-1.0.0.tgz
+    - hello-world-1.0.0.tgz
     version: 1.0.0
   home-assistant:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4403306Z"
+    created: "2027-01-01T10:14:56.018059458Z"
     description: Open source home automation
     digest: 426547de3a1435bd897c5d4a7a6af933be869f8b850ccabd5a1bb36cd3e4a288
     maintainers:
@@ -66,11 +66,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/home-assistant-1.0.0.tgz
+    - home-assistant-1.0.0.tgz
     version: 1.0.0
   jellyfin:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4419496Z"
+    created: "2027-01-01T10:14:56.01829197Z"
     description: Jellyfin media server
     digest: 58ff434c4874698bc3ca3dc558316e9b049789e31fdece4654a83d4688bdfc6b
     maintainers:
@@ -80,11 +80,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/jellyfin-1.0.0.tgz
+    - jellyfin-1.0.0.tgz
     version: 1.0.0
   jellyseerr:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4435255Z"
+    created: "2027-01-01T10:14:56.018511877Z"
     description: Integrate the *arr stack in Jellyfin
     digest: ea810a073d750cc4db62bd636e13eb62f114330a8aa80f42e2808da1e9a685af
     maintainers:
@@ -94,11 +94,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/jellyseerr-1.0.0.tgz
+    - jellyseerr-1.0.0.tgz
     version: 1.0.0
   lidarr:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4461079Z"
+    created: "2027-01-01T10:14:56.018737004Z"
     description: Automated music downloader
     digest: 32fd1ba95a08c59788bd6f96e1c48059027490e0ba106b261df918251692195f
     maintainers:
@@ -108,13 +108,13 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/lidarr-1.0.0.tgz
+    - lidarr-1.0.0.tgz
     version: 1.0.0
   lidarr-ytdl:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.448799Z"
+    created: "2027-01-01T10:14:56.018921Z"
     description: Bridge the gap between Lidarr and YouTube
-    digest: 480d760969c6393e239ba316d3ea175527af495a9f24465961c65ae12f5b58dd
+    digest: ef6e60a31170e8a00671fc71ecd590690d1a91eb149c2137e5580ad35fbe8a46
     maintainers:
     - name: nbaerts
     name: lidarr-ytdl
@@ -122,11 +122,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/lidarr-ytdl-1.0.0.tgz
+    - lidarr-ytdl-1.0.0.tgz
     version: 1.0.0
   navidrome:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4503854Z"
+    created: "2027-01-01T10:14:56.019150732Z"
     description: Personal music streaming service
     digest: 472a4bdb19b5197e5967cd0c32bcb98aa3fdc8904c3c9d8fef96a61db4ad4493
     maintainers:
@@ -136,11 +136,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/navidrome-1.0.0.tgz
+    - navidrome-1.0.0.tgz
     version: 1.0.0
   nginx-gateway:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4519785Z"
+    created: "2027-01-01T10:14:56.019387931Z"
     description: NGINX Gateway Fabric controller for bare-metal host-network clusters,
       using the Kubernetes Gateway API (gateway.networking.k8s.io)
     digest: fab368869b77a5cf7b71c06c583b0a34a45e77a11c1e0fd51498b757c75ba262
@@ -153,11 +153,11 @@ entries:
     - https://gateway-api.sigs.k8s.io/
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/nginx-gateway-1.0.0.tgz
+    - nginx-gateway-1.0.0.tgz
     version: 1.0.0
   prowlarr:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4530298Z"
+    created: "2027-01-01T10:14:56.019612313Z"
     description: Indexer for the *arr stack
     digest: 67f199c544459afa229354a95fdfc02885732ae7fec85550c6ae74c01e6d0ef8
     maintainers:
@@ -167,11 +167,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/prowlarr-1.0.0.tgz
+    - prowlarr-1.0.0.tgz
     version: 1.0.0
   qbittorrent:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4573046Z"
+    created: "2027-01-01T10:14:56.01984535Z"
     description: Torrent client
     digest: 697ce85e2390caa470aaa06d5c012fa21fe1ded83b964ad70c558828b251a66f
     maintainers:
@@ -181,11 +181,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/qbittorrent-1.0.0.tgz
+    - qbittorrent-1.0.0.tgz
     version: 1.0.0
   radarr:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.459333Z"
+    created: "2027-01-01T10:14:56.020076182Z"
     description: Automated movie downloader
     digest: 6199e87f6d9003e0f8ea1c5d6043d06b774ec77eaafe2c704cdd442f8858b524
     maintainers:
@@ -195,11 +195,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/radarr-1.0.0.tgz
+    - radarr-1.0.0.tgz
     version: 1.0.0
   sabnzbd:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4608463Z"
+    created: "2027-01-01T10:14:56.020642145Z"
     description: Usenet download tool
     digest: 8dfc1aafe6eba4af8faf72ecb730b85c0df7800a963fffe4d315862205df26fd
     maintainers:
@@ -209,11 +209,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/sabnzbd-1.0.0.tgz
+    - sabnzbd-1.0.0.tgz
     version: 1.0.0
   samba:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4629104Z"
+    created: "2027-01-01T10:14:56.021010756Z"
     description: SMB networking protocol implementation
     digest: 12a40f1ba146e00af89bb15b11dcfd7ba8529c22e460106f4b537d1f80cd3658
     maintainers:
@@ -223,11 +223,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/samba-1.0.0.tgz
+    - samba-1.0.0.tgz
     version: 1.0.0
   sonarr:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4629104Z"
+    created: "2027-01-01T10:14:56.021635659Z"
     description: Automated TV show downloader
     digest: e5ecdb176ef39af3f1730dd5d7d2d9e560f33eaab6f93e49157b2e04c6ff8a59
     maintainers:
@@ -237,11 +237,11 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/sonarr-1.0.0.tgz
+    - sonarr-1.0.0.tgz
     version: 1.0.0
   status:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4629104Z"
+    created: "2027-01-01T10:14:56.021853861Z"
     description: Self-hosted monitoring tool (uptime-kuma)
     digest: 6444e9ee711481913f5df196bbe49b7c27dd7216745216e790b12dbe5642dfec
     maintainers:
@@ -251,20 +251,20 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/status-1.0.0.tgz
+    - status-1.0.0.tgz
     version: 1.0.0
   timelimit:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4629104Z"
+    created: "2027-01-01T10:14:56.022088404Z"
     description: TimeLimit - parental control server for screen time management
     digest: 37fd47e1fe53b0fdd7df67c1d4d1ed9ebc48a628abe4421a85b30dda6cc28b97
     name: timelimit
     urls:
-    - https://nbaerts.github.io/helm-repo/timelimit-1.0.0.tgz
+    - timelimit-1.0.0.tgz
     version: 1.0.0
   vaultwarden:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.4629104Z"
+    created: "2027-01-01T10:14:56.022675029Z"
     description: Lightweight, open-source password manager server for Bitwarden clients
     digest: fce19eda8658bf0e5d2770c96fb06c5a90e8559ec3c1235dec004b6d0c893d30
     maintainers:
@@ -274,14 +274,14 @@ entries:
     - https://github.com/nbaerts/local-cluster
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/vaultwarden-1.0.0.tgz
+    - vaultwarden-1.0.0.tgz
     version: 1.0.0
   waf:
   - apiVersion: v2
-    created: "2026-11-22T19:02:52.473232Z"
+    created: "2027-01-01T10:14:56.023184661Z"
     description: OWASP ModSecurity CRS WAF proxy — sits between the Gateway and all
       app services, inspecting every request before forwarding
-    digest: 79e343ccaaf7065543c88c71c469600228378b4bf79667a3f110154b952a986b
+    digest: 5ce3dba1e63fbcc6c7342bc03b2471cec8f69cd13ed0195bb6ccdd459cc601af
     maintainers:
     - name: nbaerts
     name: waf
@@ -290,6 +290,6 @@ entries:
     - https://github.com/coreruleset/modsecurity-crs-docker
     type: application
     urls:
-    - https://nbaerts.github.io/helm-repo/waf-1.0.0.tgz
+    - waf-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-22T19:02:52.4272508Z"
+generated: "2027-01-01T10:14:56.016583561Z"
